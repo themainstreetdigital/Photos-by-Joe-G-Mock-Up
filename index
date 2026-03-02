@@ -1,0 +1,1167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ✅ SEO: Optimized Title Tag -->
+<title>Joe Graziano | Commercial Photographer Albuquerque NM | Product, Real Estate & Corporate Photography</title>
+
+<!-- ✅ SEO: Meta Description -->
+<meta name="description" content="Joe Graziano is Albuquerque's premier commercial photographer specializing in product photography, corporate headshots, real estate, architectural, 360° virtual tours, and video. Serving Santa Fe, Taos, Ruidoso & all of New Mexico.">
+
+<!-- ✅ SEO: Canonical -->
+<link rel="canonical" href="https://www.photosbyjoeg.com/">
+
+<!-- ✅ SEO: Open Graph -->
+<meta property="og:title" content="Joe Graziano | Commercial Photographer Albuquerque, NM">
+<meta property="og:description" content="Commercial photography & video for New Mexico businesses. Product, real estate, corporate, architectural, 360° virtual tours.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.photosbyjoeg.com/">
+
+<!-- ✅ SEO: Schema.org LocalBusiness + Photographer Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["LocalBusiness", "ProfessionalService"],
+  "name": "Photos by Joe G",
+  "description": "Commercial photographer in Albuquerque, NM specializing in product photography, corporate headshots, real estate photography, architectural photography, 360° virtual tours, and video production.",
+  "url": "https://www.photosbyjoeg.com",
+  "telephone": "",
+  "image": "https://www.photosbyjoeg.com/og-image.jpg",
+  "founder": {
+    "@type": "Person",
+    "name": "Joe Graziano",
+    "jobTitle": "Commercial Photographer"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Albuquerque",
+    "addressRegion": "NM",
+    "addressCountry": "US"
+  },
+  "areaServed": ["Albuquerque", "Santa Fe", "Taos", "Ruidoso", "New Mexico"],
+  "serviceType": ["Commercial Photography", "Product Photography", "Real Estate Photography", "Architectural Photography", "Corporate Headshots", "360 Virtual Tours", "Video Production"]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --black: #0a0a0a;
+    --off-black: #111111;
+    --dark: #1a1a1a;
+    --mid: #2e2e2e;
+    --gold: #c9a84c;
+    --gold-light: #e8c97a;
+    --white: #f5f0e8;
+    --white-dim: #c8c0b0;
+    --grey: #888880;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--black);
+    color: var(--white);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  /* ── NOISE TEXTURE OVERLAY ── */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0.3;
+  }
+
+  /* ── NAVIGATION ── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    padding: 1.5rem 4rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(to bottom, rgba(10,10,10,0.95), transparent);
+  }
+
+  .nav-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5rem;
+    font-weight: 300;
+    letter-spacing: 0.15em;
+    color: var(--white);
+    text-decoration: none;
+  }
+
+  .nav-logo span { color: var(--gold); }
+
+  .nav-links {
+    display: flex;
+    gap: 2.5rem;
+    list-style: none;
+  }
+
+  .nav-links a {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--white-dim);
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+
+  .nav-links a:hover { color: var(--gold); }
+
+  .nav-cta {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--black);
+    background: var(--gold);
+    padding: 0.7rem 1.5rem;
+    text-decoration: none;
+    transition: background 0.3s;
+  }
+
+  .nav-cta:hover { background: var(--gold-light); }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 8rem 4rem 4rem 4rem;
+    position: relative;
+    z-index: 2;
+  }
+
+  .hero-eyebrow {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .hero-eyebrow::before {
+    content: '';
+    display: block;
+    width: 2rem;
+    height: 1px;
+    background: var(--gold);
+  }
+
+  .hero-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(3.5rem, 6vw, 5.5rem);
+    font-weight: 300;
+    line-height: 1.05;
+    letter-spacing: -0.01em;
+    margin-bottom: 2rem;
+  }
+
+  .hero-title em {
+    font-style: italic;
+    color: var(--gold-light);
+  }
+
+  .hero-sub {
+    font-size: 1rem;
+    color: var(--white-dim);
+    max-width: 400px;
+    margin-bottom: 3rem;
+    line-height: 1.8;
+  }
+
+  .hero-actions {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  .btn-primary {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--black);
+    background: var(--gold);
+    padding: 1rem 2rem;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.3s;
+  }
+
+  .btn-primary:hover {
+    background: var(--gold-light);
+    transform: translateY(-2px);
+  }
+
+  .btn-ghost {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--white-dim);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: color 0.3s;
+  }
+
+  .btn-ghost::after {
+    content: '→';
+    transition: transform 0.3s;
+  }
+
+  .btn-ghost:hover { color: var(--gold); }
+  .btn-ghost:hover::after { transform: translateX(4px); }
+
+  .hero-right {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-img-placeholder {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a2218 40%, #1a1510 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+  }
+
+  .hero-img-placeholder::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: 
+      radial-gradient(ellipse at 70% 30%, rgba(201,168,76,0.12) 0%, transparent 60%),
+      radial-gradient(ellipse at 30% 80%, rgba(201,168,76,0.06) 0%, transparent 50%);
+  }
+
+  .hero-img-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 4px;
+    width: 85%;
+    height: 80%;
+    position: relative;
+    z-index: 2;
+  }
+
+  .img-tile {
+    background: var(--dark);
+    overflow: hidden;
+    position: relative;
+  }
+
+  .img-tile:first-child { grid-row: 1 / 3; }
+
+  .img-tile-inner {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'DM Mono', monospace;
+    font-size: 0.6rem;
+    color: var(--grey);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    background: linear-gradient(135deg, var(--dark), var(--mid));
+    transition: all 0.4s;
+    min-height: 140px;
+  }
+
+  .img-tile:hover .img-tile-inner {
+    background: linear-gradient(135deg, var(--mid), #3a3020);
+  }
+
+  /* Photo placeholder with icons */
+  .img-tile-inner svg {
+    opacity: 0.3;
+    width: 40px;
+    height: 40px;
+  }
+
+  /* ── MARQUEE ── */
+  .marquee-strip {
+    background: var(--gold);
+    padding: 0.75rem 0;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+
+  .marquee-inner {
+    display: inline-flex;
+    animation: marquee 25s linear infinite;
+    gap: 0;
+  }
+
+  .marquee-item {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--black);
+    padding: 0 2.5rem;
+  }
+
+  .marquee-sep {
+    color: var(--black);
+    opacity: 0.4;
+    padding: 0 0.5rem;
+  }
+
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+
+  /* ── STATS ── */
+  .stats {
+    padding: 5rem 4rem;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2px;
+    background: var(--mid);
+  }
+
+  .stat-item {
+    background: var(--off-black);
+    padding: 3rem 2rem;
+    text-align: center;
+    transition: background 0.3s;
+  }
+
+  .stat-item:hover { background: var(--dark); }
+
+  .stat-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3.5rem;
+    font-weight: 300;
+    color: var(--gold);
+    line-height: 1;
+    margin-bottom: 0.5rem;
+  }
+
+  .stat-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.6rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--grey);
+  }
+
+  /* ── SECTION SHARED ── */
+  section { padding: 6rem 4rem; }
+
+  .section-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .section-label::before {
+    content: '';
+    display: block;
+    width: 2rem;
+    height: 1px;
+    background: var(--gold);
+  }
+
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.5rem, 4vw, 3.5rem);
+    font-weight: 300;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+  }
+
+  /* ── SERVICES ── */
+  #services { background: var(--off-black); }
+
+  .services-header {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: end;
+    margin-bottom: 4rem;
+  }
+
+  .services-intro {
+    color: var(--white-dim);
+    font-size: 1rem;
+    line-height: 1.8;
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+  }
+
+  .service-card {
+    background: var(--dark);
+    padding: 2.5rem 2rem;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.4s;
+    cursor: pointer;
+  }
+
+  .service-card::before {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0;
+    width: 100%;
+    height: 2px;
+    background: var(--gold);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s;
+  }
+
+  .service-card:hover { background: var(--mid); }
+  .service-card:hover::before { transform: scaleX(1); }
+
+  .service-icon {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    opacity: 0.8;
+  }
+
+  .service-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem;
+    font-weight: 400;
+    margin-bottom: 0.75rem;
+  }
+
+  .service-desc {
+    font-size: 0.85rem;
+    color: var(--white-dim);
+    line-height: 1.7;
+  }
+
+  .service-keyword {
+    margin-top: 1.5rem;
+    font-family: 'DM Mono', monospace;
+    font-size: 0.6rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--gold);
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+
+  .service-card:hover .service-keyword { opacity: 1; }
+
+  /* ── ABOUT ── */
+  #about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6rem;
+    align-items: center;
+  }
+
+  .about-img {
+    aspect-ratio: 4/5;
+    background: linear-gradient(135deg, var(--dark), var(--mid));
+    position: relative;
+    overflow: hidden;
+  }
+
+  .about-img::after {
+    content: 'JOE G';
+    position: absolute;
+    bottom: 2rem; right: 2rem;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 4rem;
+    font-weight: 300;
+    color: var(--gold);
+    opacity: 0.15;
+    letter-spacing: 0.2em;
+  }
+
+  .about-img-border {
+    position: absolute;
+    top: 1.5rem; left: 1.5rem; right: -1.5rem; bottom: -1.5rem;
+    border: 1px solid var(--gold);
+    opacity: 0.3;
+    z-index: -1;
+  }
+
+  .about-text .section-title { margin-bottom: 1.5rem; }
+
+  .about-body {
+    color: var(--white-dim);
+    line-height: 1.9;
+    margin-bottom: 2rem;
+  }
+
+  .about-highlight {
+    border-left: 2px solid var(--gold);
+    padding-left: 1.5rem;
+    margin: 2rem 0;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.3rem;
+    font-style: italic;
+    color: var(--white);
+    line-height: 1.5;
+  }
+
+  /* ── TESTIMONIALS ── */
+  #testimonials { background: var(--off-black); }
+
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+    margin-top: 4rem;
+  }
+
+  .testimonial-card {
+    background: var(--dark);
+    padding: 2.5rem;
+    position: relative;
+  }
+
+  .testimonial-quote {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 4rem;
+    color: var(--gold);
+    opacity: 0.3;
+    line-height: 1;
+    margin-bottom: -1rem;
+  }
+
+  .testimonial-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    font-style: italic;
+    color: var(--white);
+    line-height: 1.7;
+    margin-bottom: 2rem;
+  }
+
+  .testimonial-author {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+
+  .testimonial-company {
+    font-size: 0.8rem;
+    color: var(--grey);
+    margin-top: 0.25rem;
+  }
+
+  /* ── COVERAGE ── */
+  #coverage {
+    background: var(--dark);
+    text-align: center;
+    padding: 5rem 4rem;
+  }
+
+  .coverage-locations {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+    margin-top: 3rem;
+  }
+
+  .coverage-city {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.8rem;
+    font-weight: 300;
+    color: var(--white-dim);
+    transition: color 0.3s;
+    position: relative;
+  }
+
+  .coverage-city.primary { color: var(--gold); }
+
+  .coverage-city::after {
+    content: attr(data-label);
+    position: absolute;
+    bottom: -1.2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: 'DM Mono', monospace;
+    font-size: 0.55rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--grey);
+    white-space: nowrap;
+  }
+
+  /* ── CTA SECTION ── */
+  #contact {
+    background: var(--gold);
+    padding: 6rem 4rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+  }
+
+  #contact .section-label { color: var(--black); opacity: 0.6; }
+  #contact .section-label::before { background: var(--black); }
+
+  .cta-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.5rem, 4vw, 3.5rem);
+    font-weight: 300;
+    color: var(--black);
+    line-height: 1.1;
+  }
+
+  .cta-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+
+  .form-group input,
+  .form-group textarea,
+  .form-group select {
+    width: 100%;
+    padding: 1rem;
+    background: rgba(0,0,0,0.1);
+    border: 1px solid rgba(0,0,0,0.2);
+    color: var(--black);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.9rem;
+    outline: none;
+    transition: border-color 0.3s;
+  }
+
+  .form-group input::placeholder,
+  .form-group textarea::placeholder {
+    color: rgba(0,0,0,0.4);
+  }
+
+  .form-group input:focus,
+  .form-group textarea:focus,
+  .form-group select:focus {
+    border-color: rgba(0,0,0,0.5);
+  }
+
+  .form-group select { appearance: none; cursor: pointer; }
+
+  .form-group textarea { resize: vertical; min-height: 100px; }
+
+  .btn-submit {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--white);
+    background: var(--black);
+    padding: 1.1rem 2rem;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s;
+    align-self: flex-start;
+  }
+
+  .btn-submit:hover { background: var(--off-black); transform: translateY(-2px); }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--off-black);
+    padding: 4rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 3rem;
+    border-top: 1px solid var(--mid);
+  }
+
+  .footer-brand .nav-logo { font-size: 1.8rem; display: block; margin-bottom: 1rem; }
+
+  .footer-tagline {
+    font-size: 0.85rem;
+    color: var(--grey);
+    line-height: 1.7;
+    max-width: 280px;
+  }
+
+  .footer-heading {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+  }
+
+  .footer-links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .footer-links a {
+    font-size: 0.9rem;
+    color: var(--white-dim);
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+
+  .footer-links a:hover { color: var(--gold); }
+
+  .footer-bottom {
+    grid-column: 1 / -1;
+    border-top: 1px solid var(--mid);
+    padding-top: 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .footer-copy {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.6rem;
+    letter-spacing: 0.1em;
+    color: var(--grey);
+  }
+
+  /* ── SCROLL ANIMATIONS ── */
+  .reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+  }
+
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    nav { padding: 1.5rem 2rem; }
+    .nav-links { display: none; }
+    .hero { grid-template-columns: 1fr; }
+    .hero-left { padding: 8rem 2rem 4rem; }
+    .hero-right { height: 50vw; }
+    .stats { grid-template-columns: repeat(2, 1fr); padding: 3rem 2rem; }
+    section { padding: 4rem 2rem; }
+    .services-header { grid-template-columns: 1fr; gap: 2rem; }
+    .services-grid { grid-template-columns: 1fr; }
+    #about { grid-template-columns: 1fr; }
+    .testimonials-grid { grid-template-columns: 1fr; }
+    #contact { grid-template-columns: 1fr; padding: 4rem 2rem; }
+    footer { grid-template-columns: 1fr; padding: 3rem 2rem; }
+    .footer-bottom { flex-direction: column; gap: 1rem; text-align: center; }
+    .form-row { grid-template-columns: 1fr; }
+    .coverage-locations { gap: 2rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ✅ NAV -->
+<nav role="navigation" aria-label="Main navigation">
+  <a href="/" class="nav-logo">photos by <span>joe</span>G</a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#testimonials">Work</a></li>
+    <li><a href="#coverage">Coverage</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta">Get a Quote</a>
+</nav>
+
+<!-- ✅ HERO — H1 includes primary keyword -->
+<main>
+<section class="hero" aria-label="Hero">
+  <div class="hero-left">
+    <div class="hero-eyebrow">Albuquerque, New Mexico</div>
+    <h1 class="hero-title">
+      Commercial<br>
+      <em>Photography</em><br>
+      & Video
+    </h1>
+    <p class="hero-sub">
+      Joe Graziano captures New Mexico businesses at their best — from product photography and corporate headshots to architectural, real estate, and 360° virtual tours.
+    </p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn-primary">Start a Project</a>
+      <a href="#services" class="btn-ghost">View Services</a>
+    </div>
+  </div>
+  <div class="hero-right" aria-hidden="true">
+    <div class="hero-img-placeholder">
+      <div class="hero-img-grid">
+        <div class="img-tile">
+          <div class="img-tile-inner">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+              <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+              <circle cx="12" cy="13" r="4"/>
+            </svg>
+          </div>
+        </div>
+        <div class="img-tile"><div class="img-tile-inner">Product</div></div>
+        <div class="img-tile"><div class="img-tile-inner">360°</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-strip" aria-hidden="true">
+  <div class="marquee-inner">
+    <span class="marquee-item">Commercial Photography</span><span class="marquee-sep">·</span>
+    <span class="marquee-item">Product Photography</span><span class="marquee-sep">·</span>
+    <span class="marquee-item">Real Estate Photography</span><span class="marquee-sep">·</span>
+    <span class="marquee-item">Corporate Headshots</span><span class="marquee-sep">·</span>
+    <span class="marquee-item">360° Virtual Tours</span><span class="marquee-sep">·</span>
+    <span class="marquee-item">Architectural Photography</span><span class="marquee-sep">·</span>
+    <span class="marquee-item">Video Production</span><span class="marquee-sep">·</span>
+    <span class="marquee-item">Albuquerque · Santa Fe · Taos · Ruidoso</span><span class="marquee-sep">·</span>
+    <!-- duplicate for seamless loop -->
+    <span class="marquee-item">Commercial Photography</span><span class="marquee-sep">·</span>
+    <span class="marquee-item">Product Photography</span><span class="marquee-sep">·</span>
+    <span class="marquee-item">Real Estate Photography</span><span class="marquee-sep">·</span>
+    <span class="marquee-item">Corporate Headshots</span><span class="marquee-sep">·</span>
+    <span class="marquee-item">360° Virtual Tours</span><span class="marquee-sep">·</span>
+    <span class="marquee-item">Architectural Photography</span><span class="marquee-sep">·</span>
+    <span class="marquee-item">Video Production</span><span class="marquee-sep">·</span>
+    <span class="marquee-item">Albuquerque · Santa Fe · Taos · Ruidoso</span><span class="marquee-sep">·</span>
+  </div>
+</div>
+
+<!-- STATS -->
+<div class="stats" aria-label="About Joe in numbers">
+  <div class="stat-item reveal">
+    <div class="stat-num">15+</div>
+    <div class="stat-label">Years Experience</div>
+  </div>
+  <div class="stat-item reveal">
+    <div class="stat-num">500+</div>
+    <div class="stat-label">Projects Delivered</div>
+  </div>
+  <div class="stat-item reveal">
+    <div class="stat-num">7</div>
+    <div class="stat-label">Service Specialties</div>
+  </div>
+  <div class="stat-item reveal">
+    <div class="stat-num">4</div>
+    <div class="stat-label">NM Markets Served</div>
+  </div>
+</div>
+
+<!-- ✅ SERVICES — H2 with keyword-rich headings -->
+<section id="services" aria-labelledby="services-heading">
+  <div class="services-header">
+    <div>
+      <div class="section-label">What We Do</div>
+      <h2 class="section-title reveal" id="services-heading">
+        Full-Service<br>Commercial<br>Photography
+      </h2>
+    </div>
+    <p class="services-intro reveal">
+      Whether you need product images for your Shopify store, corporate headshots for LinkedIn, or a 360° virtual tour of your commercial space — Joe delivers polished, on-brand visuals that drive results. One photographer, every format.
+    </p>
+  </div>
+
+  <div class="services-grid">
+    <!-- ✅ SEO: Each card contains keyword-rich text -->
+    <div class="service-card reveal">
+      <div class="service-icon">📦</div>
+      <h3 class="service-name">Product Photography</h3>
+      <p class="service-desc">E-commerce and studio product photography for Shopify stores, brand websites, and marketing campaigns. Clean backgrounds, lifestyle setups, and detail shots that convert.</p>
+      <div class="service-keyword">Albuquerque Product Photographer</div>
+    </div>
+
+    <div class="service-card reveal">
+      <div class="service-icon">🏢</div>
+      <h3 class="service-name">Corporate & Headshots</h3>
+      <p class="service-desc">Professional headshots and executive portraits for LinkedIn, company websites, press kits, and annual reports. On-location or in-studio, throughout New Mexico.</p>
+      <div class="service-keyword">Albuquerque Corporate Headshots</div>
+    </div>
+
+    <div class="service-card reveal">
+      <div class="service-icon">🏠</div>
+      <h3 class="service-name">Real Estate Photography</h3>
+      <p class="service-desc">Commercial and residential real estate listing photography that makes properties stand out. HDR interiors, aerials, and twilight shots for faster sales and higher prices.</p>
+      <div class="service-keyword">NM Real Estate Photographer</div>
+    </div>
+
+    <div class="service-card reveal">
+      <div class="service-icon">🏛️</div>
+      <h3 class="service-name">Architectural Photography</h3>
+      <p class="service-desc">Editorial-quality architectural photography for architects, developers, designers, and magazines. Interiors, exteriors, and construction documentation.</p>
+      <div class="service-keyword">Albuquerque Architectural Photography</div>
+    </div>
+
+    <div class="service-card reveal">
+      <div class="service-icon">🌐</div>
+      <h3 class="service-name">360° Virtual Tours</h3>
+      <p class="service-desc">Immersive 360° photography and virtual reality walkthroughs for real estate listings, hospitality, retail, and Google Street View Business. Stand out in search results.</p>
+      <div class="service-keyword">360 Virtual Tour Photography NM</div>
+    </div>
+
+    <div class="service-card reveal">
+      <div class="service-icon">🎬</div>
+      <h3 class="service-name">Commercial Video</h3>
+      <p class="service-desc">Brand videos, social media content, event coverage, and promotional video production. Combining photography and videography for cohesive campaigns.</p>
+      <div class="service-keyword">Albuquerque Commercial Video</div>
+    </div>
+  </div>
+</section>
+
+<!-- ✅ ABOUT — builds trust, includes personal brand keywords -->
+<section id="about" aria-labelledby="about-heading">
+  <div class="about-img reveal" aria-label="Joe Graziano, photographer">
+    <div class="about-img-border"></div>
+    <div style="display:flex;align-items:center;justify-content:center;height:100%;font-family:'Cormorant Garamond',serif;font-size:1rem;color:var(--grey);letter-spacing:0.2em;text-transform:uppercase;">Photo of Joe</div>
+  </div>
+  <div class="about-text">
+    <div class="section-label">The Photographer</div>
+    <h2 class="section-title reveal" id="about-heading">
+      Joe Graziano —<br>
+      <em>Albuquerque's</em><br>
+      Commercial Eye
+    </h2>
+    <p class="about-body reveal">
+      Based in Albuquerque, New Mexico, Joe Graziano has spent over a decade creating commercial photography and video for businesses across the state. From product shoots for e-commerce brands to architectural documentation for developers and 360° virtual tours for hospitality clients, Joe brings technical precision and creative vision to every project.
+    </p>
+    <blockquote class="about-highlight reveal">
+      "I don't just photograph your business — I help you show the world what makes it worth choosing."
+    </blockquote>
+    <p class="about-body reveal">
+      Joe serves clients throughout Albuquerque, Santa Fe, Taos, Ruidoso, and surrounding New Mexico communities. With a single-vendor approach to photo and video, projects stay cohesive, timelines stay tight, and budgets stay predictable.
+    </p>
+    <a href="#contact" class="btn-primary" style="margin-top:1rem;">Work with Joe</a>
+  </div>
+</section>
+
+<!-- ✅ TESTIMONIALS — social proof above the fold -->
+<section id="testimonials" aria-labelledby="testimonials-heading">
+  <div class="section-label">Client Stories</div>
+  <h2 class="section-title reveal" id="testimonials-heading">What Clients Say</h2>
+  <div class="testimonials-grid">
+    <div class="testimonial-card reveal">
+      <div class="testimonial-quote">"</div>
+      <p class="testimonial-text">Joe completely transformed our Shopify store. Our product images used to look amateur — now they look like a national brand. Sales have noticeably improved since the shoot.</p>
+      <div class="testimonial-author">Sarah M.</div>
+      <div class="testimonial-company">E-Commerce Brand, Albuquerque NM</div>
+    </div>
+    <div class="testimonial-card reveal">
+      <div class="testimonial-quote">"</div>
+      <p class="testimonial-text">The 360° virtual tour Joe produced for our property drove three serious offers within a week of listing. It's the best ROI we've ever gotten from photography.</p>
+      <div class="testimonial-author">David R.</div>
+      <div class="testimonial-company">Commercial Real Estate, Santa Fe NM</div>
+    </div>
+    <div class="testimonial-card reveal">
+      <div class="testimonial-quote">"</div>
+      <p class="testimonial-text">We needed headshots and brand photos for our whole team in one day. Joe organized everything flawlessly and the results were better than any agency we've used before.</p>
+      <div class="testimonial-author">Maria L.</div>
+      <div class="testimonial-company">Corporate Client, Albuquerque NM</div>
+    </div>
+  </div>
+</section>
+
+<!-- ✅ COVERAGE — geo SEO section -->
+<section id="coverage" aria-labelledby="coverage-heading">
+  <div class="section-label">Service Area</div>
+  <h2 class="section-title reveal" id="coverage-heading">Serving All of New Mexico</h2>
+  <p style="color:var(--white-dim);max-width:600px;margin:1rem auto 0;font-size:0.95rem;" class="reveal">
+    Based in Albuquerque with regular travel throughout the state. Commercial photography and video for businesses in Albuquerque, Santa Fe, Taos, Ruidoso, and beyond.
+  </p>
+  <div class="coverage-locations">
+    <div class="coverage-city primary" data-label="Home Base">Albuquerque</div>
+    <div class="coverage-city" data-label="Regular Coverage">Santa Fe</div>
+    <div class="coverage-city" data-label="Regular Coverage">Taos</div>
+    <div class="coverage-city" data-label="Regular Coverage">Ruidoso</div>
+    <div class="coverage-city" data-label="By Request">Statewide</div>
+  </div>
+</section>
+
+<!-- ✅ CTA / CONTACT — conversion section -->
+<section id="contact" aria-labelledby="contact-heading">
+  <div>
+    <div class="section-label">Start a Project</div>
+    <h2 class="cta-title reveal" id="contact-heading">
+      Let's Make<br>
+      Something<br>
+      Remarkable.
+    </h2>
+    <p style="color:rgba(0,0,0,0.6);margin-top:1.5rem;font-size:0.95rem;line-height:1.8;max-width:380px;" class="reveal">
+      Tell us about your project and we'll get back to you within 24 hours with a custom quote.
+    </p>
+  </div>
+  <div>
+    <div class="cta-form" role="form" aria-label="Contact form">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="name" style="display:none;">Your Name</label>
+          <input type="text" id="name" placeholder="Your Name" autocomplete="name">
+        </div>
+        <div class="form-group">
+          <label for="email" style="display:none;">Email Address</label>
+          <input type="email" id="email" placeholder="Email Address" autocomplete="email">
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="company" style="display:none;">Company (optional)</label>
+        <input type="text" id="company" placeholder="Company (optional)" autocomplete="organization">
+      </div>
+      <div class="form-group">
+        <label for="service" style="display:none;">Service Needed</label>
+        <select id="service">
+          <option value="" disabled selected>Service Needed</option>
+          <option>Product Photography</option>
+          <option>Corporate Headshots</option>
+          <option>Real Estate Photography</option>
+          <option>Architectural Photography</option>
+          <option>360° Virtual Tour</option>
+          <option>Commercial Video</option>
+          <option>Multiple / Unsure</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="message" style="display:none;">Project Details</label>
+        <textarea id="message" placeholder="Tell us about your project — timeline, location, goals..."></textarea>
+      </div>
+      <button class="btn-submit" type="button">Send Inquiry →</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer role="contentinfo">
+  <div class="footer-brand">
+    <a href="/" class="nav-logo">photos by <span>joe</span>G</a>
+    <p class="footer-tagline">Commercial photography & video for New Mexico businesses. Albuquerque based, state-wide coverage.</p>
+  </div>
+  <div>
+    <div class="footer-heading">Services</div>
+    <ul class="footer-links">
+      <li><a href="#services">Product Photography</a></li>
+      <li><a href="#services">Corporate Headshots</a></li>
+      <li><a href="#services">Real Estate Photography</a></li>
+      <li><a href="#services">Architectural Photography</a></li>
+      <li><a href="#services">360° Virtual Tours</a></li>
+      <li><a href="#services">Commercial Video</a></li>
+    </ul>
+  </div>
+  <div>
+    <div class="footer-heading">Contact</div>
+    <ul class="footer-links">
+      <li><a href="#contact">Get a Quote</a></li>
+      <li><a href="#about">About Joe</a></li>
+      <li><a href="#coverage">Service Area</a></li>
+      <li><a href="mailto:joe@photosbyjoeg.com">joe@photosbyjoeg.com</a></li>
+    </ul>
+    <div style="margin-top:2rem;">
+      <div class="footer-heading">Location</div>
+      <p style="font-size:0.85rem;color:var(--grey);line-height:1.7;">
+        Albuquerque, New Mexico<br>
+        Serving Santa Fe · Taos · Ruidoso<br>
+        & All of New Mexico
+      </p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2026 Photos by Joe G · Albuquerque, NM · Commercial Photography & Video</div>
+    <div class="footer-copy">Portraits · Product · Real Estate · Architecture · 360° VR · Video</div>
+  </div>
+</footer>
+
+<script>
+  // ── Scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('visible'), i * 80);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  reveals.forEach(el => observer.observe(el));
+
+  // ── Nav background on scroll
+  const nav = document.querySelector('nav');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 80) {
+      nav.style.background = 'rgba(10,10,10,0.97)';
+      nav.style.backdropFilter = 'blur(10px)';
+    } else {
+      nav.style.background = 'linear-gradient(to bottom, rgba(10,10,10,0.95), transparent)';
+      nav.style.backdropFilter = 'none';
+    }
+  });
+
+  // ── Form submit mock
+  document.querySelector('.btn-submit').addEventListener('click', function() {
+    const name = document.getElementById('name').value;
+    if (name) {
+      this.textContent = '✓ Message Sent!';
+      this.style.background = '#2a6a2a';
+      setTimeout(() => {
+        this.textContent = 'Send Inquiry →';
+        this.style.background = '';
+      }, 3000);
+    } else {
+      document.getElementById('name').style.borderColor = 'rgba(0,0,0,0.6)';
+      document.getElementById('name').focus();
+    }
+  });
+</script>
+</body>
+</html>
